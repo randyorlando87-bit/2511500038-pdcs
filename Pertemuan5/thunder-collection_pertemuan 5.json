@@ -1,0 +1,30 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "pertemuan 5",
+    "collectionId": "03c52b8a-5b7f-4e34-9c65-3a1d477ba381",
+    "dateExported": "2026-12-07T07:37:29.809Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "5453120c-a3d1-4770-9d0c-60f3731dc3a1",
+            "colId": "03c52b8a-5b7f-4e34-9c65-3a1d477ba381",
+            "containerId": "",
+            "name": "http://localhost/2511500038_pdcs/pertemuan5/api/mahasiswa.php",
+            "url": "http://localhost/2511500038_pdcs/pertemuan5/api/mahasiswa.php",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2026-12-07T07:36:44.373Z",
+            "modified": "2026-12-07T07:36:44.373Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    " "
+                ],
+                "form": []
+            }
+        }
+    ],
+    "ref": "KjHxGLGBHPQa_ceAXfFp71ood1lJa9Ido0uZjn47N43dZtEeJ-SvN_Z4tjwzeM4j8Ew0rcBMzfvurYbj-UaOiQ"
+}
